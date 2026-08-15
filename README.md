@@ -6,7 +6,7 @@
 
 Boost your gaming: free RAM, monitor FPS, control brightness and volume from a floating dock, block distractions, record gameplay — all in one tap.
 
-[![Release](https://img.shields.io/badge/Latest%20Release-v1.0.1-9A6BFF?style=flat-square)](https://github.com/farma3334/boostUP-releases/releases/latest)
+[![Release](https://img.shields.io/badge/Latest%20Release-v1.1.0-9A6BFF?style=flat-square)](https://github.com/farma3334/boostUP-releases/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-00E5A0?style=flat-square)](https://www.android.com/)
 [![Size](https://img.shields.io/badge/APK-%E2%89%8821%20MB-4DC3FF?style=flat-square)](https://github.com/farma3334/boostUP-releases/releases)
 [![License](https://img.shields.io/badge/Proprietary-All%20Rights%20Reserved-FFC24D?style=flat-square)](LICENSE)
@@ -19,7 +19,8 @@ Boost your gaming: free RAM, monitor FPS, control brightness and volume from a f
 
 | Version | File | Notes |
 |---------|------|-------|
-| **v1.0.1** (latest) | [boostUP-v1.0.1.apk](https://github.com/farma3334/boostUP-releases/releases/download/v1.0.1/boostUP-v1.0.1.apk) | Vico charts, Cool Phone, fixes |
+| **v1.1.0** (latest) | [boostUP-v1.1.0.apk](https://github.com/farma3334/boostUP-releases/releases/download/v1.1.0/boostUP-v1.1.0.apk) | Redesigned dock, Cool Phone, Vico charts |
+| v1.0.1 | [boostUP-v1.0.1.apk](https://github.com/farma3334/boostUP-releases/releases/download/v1.0.1/boostUP-v1.0.1.apk) | Vico charts, Cool Phone, fixes |
 | v1.0.0 | [boostUP-v1.0.0.apk](https://github.com/farma3334/boostUP-releases/releases/download/v1.0.0/boostUP-v1.0.0.apk) | First public build |
 
 All versions: [Releases page](https://github.com/farma3334/boostUP-releases/releases)
